@@ -23,3 +23,11 @@ setInterval(() => {
   index = (index+1) % cards.length;
   moveToSlide(index);
 }, 4000);
+
+// Função de compra
+document.querySelectorAll('.comprar').forEach(btn => {
+  btn.addEventListener('click', () => {
+    alert('Compra finalizada! Obrigado por escolher nossa Loja Esportiva.');
+    // Futuramente: integrar com carrinho/checkout real
+  });
+});
