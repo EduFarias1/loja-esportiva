@@ -1,27 +1,71 @@
-<section class="carrossel">
-  <h2>Lançamentos</h2>
-  <div class="carousel-container">
-    <button class="prev">◀</button>
-    <div class="carousel-track">
-      <div class="card">
-        <img src="img/tenis1.jpg" alt="Tênis Running">
-        <h3>Tênis Running</h3>
-        <p>R$ 299,90</p>
-        <button class="btn">Comprar</button>
-      </div>
-      <div class="card">
-        <img src="img/tenis2.jpg" alt="Tênis Casual">
-        <h3>Tênis Casual</h3>
-        <p>R$ 249,90</p>
-        <button class="btn">Comprar</button>
-      </div>
-      <div class="card">
-        <img src="img/tenis3.jpg" alt="Tênis Performance">
-        <h3>Tênis Performance</h3>
-        <p>R$ 399,90</p>
-        <button class="btn">Comprar</button>
-      </div>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja Esportiva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Loja Esportiva</div>
+    <nav>
+      <ul>
+        <li><a href="#tenis">Tênis</a></li>
+        <li><a href="#roupas">Roupas</a></li>
+        <li><a href="#acessorios">Acessórios</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="cart">🛒</div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Estilo & Performance</h1>
+      <p>Inspirado em Nike e Adidas</p>
+      <button class="btn">Comprar Agora</button>
     </div>
-    <button class="next">▶</button>
-  </div>
-</section>
+  </section>
+
+  <!-- Carrossel -->
+  <section class="carrossel">
+    <h2>Lançamentos</h2>
+    <div class="carousel-container">
+      <div class="carousel-track">
+        <div class="card"><img src="img/tenis1.jpg"><h3>Running Pro</h3><p>R$ 299,90</p><button class="btn">Comprar</button></div>
+        <div class="card"><img src="img/tenis2.jpg"><h3>Casual Street</h3><p>R$ 249,90</p><button class="btn">Comprar</button></div>
+        <div class="card"><img src="img/tenis3.jpg"><h3>Performance Max</h3><p>R$ 399,90</p><button class="btn">Comprar</button></div>
+      </div>
+      <div class="indicators"></div>
+    </div>
+  </section>
+
+  <!-- Produtos -->
+  <section class="produtos" id="tenis">
+    <h2>Nossos Produtos</h2>
+    <div class="grid">
+      <div class="card"><img src="img/roupa1.jpg"><h3>Camiseta Dry Fit</h3><p>R$ 99,90</p><button class="btn">Comprar</button></div>
+      <div class="card"><img src="img/acessorio1.jpg"><h3>Mochila Esportiva</h3><p>R$ 149,90</p><button class="btn">Comprar</button></div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="contato" id="contato">
+    <h2>Fale Conosco</h2>
+    <form>
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu e-mail" required>
+      <textarea placeholder="Sua mensagem"></textarea>
+      <button class="btn">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Loja Esportiva - Inspirado em Nike & Adidas</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
