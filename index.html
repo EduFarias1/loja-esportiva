@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Loja Esportiva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Loja Esportiva da Minha Namorada</h1>
+  </header>
+
+  <section id="produtos">
+    <!-- Exemplo de produto -->
+    <div class="produto">
+      <img src="img/produto1.jpg" alt="Tênis esportivo">
+      <h2>Tênis Esportivo</h2>
+      <p>R$ 199,90</p>
+      <button onclick="adicionarCarrinho('Tênis Esportivo', 199.90)">Adicionar ao carrinho</button>
+    </div>
+  </section>
+
+  <section id="carrinho">
+    <h2>Carrinho</h2>
+    <ul id="lista-carrinho"></ul>
+    <p id="total"></p>
+    <button onclick="finalizarCompra()">Finalizar pelo WhatsApp</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
